@@ -1,0 +1,109 @@
+body, html{
+    height:100%;
+    margin:0;
+    font-size:16px;
+    font-family:"Lato", sans-serif;
+    font-weight:400;
+    line-height:1.8em;
+    color:#666;
+  }
+  header{
+    position: fixed;
+    background-color: #000;
+    background-position: top;
+    background-position: left ;
+    font-size: larger;
+    width: 100%;
+    height: 40px;
+    padding-top: 20px;
+    word-spacing: 40px;
+    text-align: right;
+    z-index: 1;
+   
+}
+  
+  .pimg1, .pimg2, .pimg3{
+    position:relative;
+    
+    background-position:center;
+    background-size:cover;
+    opacity: 0.78;
+    background-attachment:fixed;
+  }
+  
+  .pimg1{
+    background-image:url('./pexels-sebastian-ervi-1763075.jpg');
+    min-height:100%;
+  }
+  
+  .pimg2{
+    background-image:url('./pexels-sander-dalhuisen-2565872.jpg');
+    min-height:400px;
+  }
+  
+  .pimg3{
+    background-image:url('./pexels-leonardo-gonzalez-3185323.jpg');
+    min-height:400px;
+  }
+  
+  .section{
+    text-align:center;
+    padding:50px 80px;
+  }
+  
+  .section-light{
+    background-color:#f4f4f4;
+    color:#666;
+    font-size: larger;
+  }
+  
+  .section-dark{
+    background-color:#282e34;
+    color:#ddd;
+    font-size: larger;
+  }
+  
+  .ptext{
+    position:absolute;
+    top:50%;
+    width:100%;
+    text-align:center;
+    color:#000;
+    font-size:27px;
+    letter-spacing:8px;
+    text-transform:uppercase;
+  }
+  
+  .ptext .border{
+    background-color:#111;
+    color:#fff;
+    padding:20px;
+  }
+  
+  .ptext .border.trans{
+    background-color:transparent;
+  }
+  
+  a{
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  a:visited {
+    color: rgb(0, 225, 255);
+  }
+  
+  
+    a:hover{
+    background: #ff96ad;
+    box-shadow: 0 0 5px #ff96ad, 0 0 25px #ff96ad,0 0 50px #ff96ad, 0 0 200px #ff96ad;
+    transition: ease-in-out 2s;
+  }
+footer{
+ display: flex;
+ align-items: center;
+ justify-content:center;
+ color: black;
+  z-index:2;
+}
+  
